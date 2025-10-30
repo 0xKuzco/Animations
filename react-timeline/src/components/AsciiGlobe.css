@@ -1,0 +1,23 @@
+.ascii-globe-container {
+  width: 100%;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8e3d8;
+  overflow: hidden;
+  position: relative;
+}
+
+.ascii-globe-container canvas {
+  display: block;
+  font-family: 'Courier New', monospace;
+  font-size: 10px;
+  line-height: 1;
+}
+
+@media (max-width: 640px) {
+  .ascii-globe-container {
+    height: 400px;
+  }
+}

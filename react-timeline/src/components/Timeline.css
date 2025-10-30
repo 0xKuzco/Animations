@@ -1,0 +1,144 @@
+.timeline-container {
+  width: 100%;
+  padding: 40px 20px;
+  background: #e8e3d8;
+}
+
+.timeline {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  padding: 20px 0 20px 0;
+}
+
+/* Fixed grey background line */
+.timeline-line-bg {
+  position: absolute;
+  left: 20px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #a8a297;
+}
+
+/* Animated dark fill line */
+.timeline-line-fill {
+  position: absolute;
+  left: 20px;
+  top: 0;
+  width: 2px;
+  background: #1a1a1a;
+  z-index: 1;
+  will-change: height;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 80px;
+  margin-bottom: 50px;
+  will-change: opacity, transform;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: 7px;
+  top: 0;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.timeline-dot {
+  width: 28px;
+  height: 28px;
+  background: #a8a297;
+  border-radius: 50%;
+  will-change: transform, background-color;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.timeline-dot:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.timeline-content {
+  padding: 0;
+}
+
+.timeline-title {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #4a4a4a;
+  line-height: 1.4;
+}
+
+.timeline-description {
+  margin: 0 0 10px 0;
+  color: #6a6a6a;
+  line-height: 1.6;
+  font-size: 15px;
+  max-width: 700px;
+}
+
+.timeline-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.timeline-list li {
+  position: relative;
+  padding-left: 24px;
+  margin-bottom: 6px;
+  color: #6a6a6a;
+  font-size: 15px;
+  line-height: 1.5;
+  will-change: opacity, transform;
+}
+
+.timeline-list li:before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: #a8a297;
+  font-size: 14px;
+  transition: transform 0.2s ease;
+}
+
+.timeline-list li:hover:before {
+  transform: translateX(3px);
+}
+
+@media (max-width: 640px) {
+  .timeline-line-bg,
+  .timeline-line-fill {
+    left: 14px;
+  }
+
+  .timeline-marker {
+    left: 1px;
+  }
+
+  .timeline-item {
+    padding-left: 60px;
+    margin-bottom: 40px;
+  }
+
+  .timeline-title {
+    font-size: 18px;
+  }
+
+  .timeline-description,
+  .timeline-list li {
+    font-size: 14px;
+  }
+}
